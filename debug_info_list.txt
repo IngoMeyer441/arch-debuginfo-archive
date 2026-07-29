@@ -5206,3 +5206,1737 @@ BuildID: bea7cb62bfdb2aa622ca52c705df016c3ab000b6
 Version: 2.44+r3+g0b05bc142249-1
 URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bea7cb62bfdb2aa622ca52c705df016c3ab000b6/debuginfo
 
+PackageName: glibc
+FilePath: /usr/bin/gencat
+BuildID: 313d14bf73c58717918b6c23482e52a565934742
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-313d14bf73c58717918b6c23482e52a565934742/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/getconf
+BuildID: 05c38d1d41055d316476f3310aa7a64f4b48f838
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-05c38d1d41055d316476f3310aa7a64f4b48f838/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/getent
+BuildID: 3d904903811474320cd6ae985d5ebc4ff118c234
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3d904903811474320cd6ae985d5ebc4ff118c234/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/iconv
+BuildID: 1dc0d19086b43141bf753777253473c282c95e45
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1dc0d19086b43141bf753777253473c282c95e45/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/iconvconfig
+BuildID: f69dcc92083a63f46bfbbcb2fb8810538b0d55fb
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f69dcc92083a63f46bfbbcb2fb8810538b0d55fb/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/ldconfig
+BuildID: a58e4692634836c629b1b89a1b32777c5aab362f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a58e4692634836c629b1b89a1b32777c5aab362f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/locale
+BuildID: 0c2a413d73dc000c49f501e3c2434a127f145799
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0c2a413d73dc000c49f501e3c2434a127f145799/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/localedef
+BuildID: 9eda196bfcb8a167d6f97279d5960fc8aacec5ca
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9eda196bfcb8a167d6f97279d5960fc8aacec5ca/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/makedb
+BuildID: bc8ead1a8df843e7dc61d3bd20b7a760e14574c9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bc8ead1a8df843e7dc61d3bd20b7a760e14574c9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/memusagestat
+BuildID: 8b4883528387ac7e828f164598aaf3a6fde8fcdf
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8b4883528387ac7e828f164598aaf3a6fde8fcdf/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/pcprofiledump
+BuildID: 2e1eaa603c587e46c4e1d3ed2ce485a823cff4bd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2e1eaa603c587e46c4e1d3ed2ce485a823cff4bd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/pldd
+BuildID: 76b1fb99c77529eaa29a1461cf10a2cfbd623272
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-76b1fb99c77529eaa29a1461cf10a2cfbd623272/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/sln
+BuildID: 51e1a1273e64a5f938e783f6dae0e81d105e49cf
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-51e1a1273e64a5f938e783f6dae0e81d105e49cf/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/sprof
+BuildID: 1217a12e50c42dd83e21b76f9a26ed2bd481cd98
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1217a12e50c42dd83e21b76f9a26ed2bd481cd98/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/audit/sotruss-lib.so
+BuildID: 7795861f1ed70cc4c8e160d68460bcd7bba89e81
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7795861f1ed70cc4c8e160d68460bcd7bba89e81/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ANSI_X3.110.so
+BuildID: 35e17279b177953058b0cfcd183e6dccc788f9d9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-35e17279b177953058b0cfcd183e6dccc788f9d9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ARMSCII-8.so
+BuildID: f2caac0152d15d32c9b4d6b9a8a1bdb5e17862d1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f2caac0152d15d32c9b4d6b9a8a1bdb5e17862d1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ASMO_449.so
+BuildID: da5bca1ce4f4af1c2b0de3373d31607fcdc8d174
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-da5bca1ce4f4af1c2b0de3373d31607fcdc8d174/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/BIG5.so
+BuildID: 2b2b22d07c854108c423c261ebdc42a3b7561030
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2b2b22d07c854108c423c261ebdc42a3b7561030/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/BIG5HKSCS.so
+BuildID: 847064c0b44d63330255bec981b0358776d90159
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-847064c0b44d63330255bec981b0358776d90159/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/BRF.so
+BuildID: b13ad48510336efedf5612c7b72f30841dbb49cc
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b13ad48510336efedf5612c7b72f30841dbb49cc/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP10007.so
+BuildID: 3f1f78d2bdbaa3f42ce6c085c4e54aac101de248
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3f1f78d2bdbaa3f42ce6c085c4e54aac101de248/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1125.so
+BuildID: 8e90a64e58fda53ac0f8d58982ec5d09b543607f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8e90a64e58fda53ac0f8d58982ec5d09b543607f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1250.so
+BuildID: d31e6b6f370dbe2cd7323fd2de4138ce2e7ca10d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d31e6b6f370dbe2cd7323fd2de4138ce2e7ca10d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1251.so
+BuildID: 6b62f855eb9f5917090a1c40586896052895ce89
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6b62f855eb9f5917090a1c40586896052895ce89/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1252.so
+BuildID: a7791b3432fd69bc00bf12fcdfbe658839af8f2b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a7791b3432fd69bc00bf12fcdfbe658839af8f2b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1253.so
+BuildID: 8c17b5f651f9f1855ffc1336f0cb3e743b3f17a4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8c17b5f651f9f1855ffc1336f0cb3e743b3f17a4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1254.so
+BuildID: 5aa48be8599e30bac3fe7df31e46fa4b6c16c7f2
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5aa48be8599e30bac3fe7df31e46fa4b6c16c7f2/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1255.so
+BuildID: 2723b1bb857f8ebbf589a712f1c83c632f6c085a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2723b1bb857f8ebbf589a712f1c83c632f6c085a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1256.so
+BuildID: 715f5cae4655c05c622142fcdd7926b9c53ebc74
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-715f5cae4655c05c622142fcdd7926b9c53ebc74/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1257.so
+BuildID: f41402a97c5eb08ccd123642e763ece57392054c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f41402a97c5eb08ccd123642e763ece57392054c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP1258.so
+BuildID: aba5f6256542f749c6dfef3db155627744ebc425
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-aba5f6256542f749c6dfef3db155627744ebc425/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP737.so
+BuildID: eb357a86a4040ebc8a8c94915a4efbb136c73b5d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-eb357a86a4040ebc8a8c94915a4efbb136c73b5d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP770.so
+BuildID: 1058011facf58542e2474be9203ebf6df9a967d0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1058011facf58542e2474be9203ebf6df9a967d0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP771.so
+BuildID: 8bd536feaa36e5c0a7806b5311c2f34e5706cb1f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8bd536feaa36e5c0a7806b5311c2f34e5706cb1f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP772.so
+BuildID: 6a2b33062d77d8e3218c9851328d99b9d8366ee0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6a2b33062d77d8e3218c9851328d99b9d8366ee0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP773.so
+BuildID: e4af617f6fcf1fd7b49cf880eaee27c5d5ebbf89
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e4af617f6fcf1fd7b49cf880eaee27c5d5ebbf89/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP774.so
+BuildID: ecb83aa70fede2c864005b611a06d4e2b580cdc0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ecb83aa70fede2c864005b611a06d4e2b580cdc0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP775.so
+BuildID: f7fb79f03e31ac5f469c6f8c89291870b5894694
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f7fb79f03e31ac5f469c6f8c89291870b5894694/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CP932.so
+BuildID: a533615cc741a0974fd661910bafb3f7dbf7e2ad
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a533615cc741a0974fd661910bafb3f7dbf7e2ad/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CSN_369103.so
+BuildID: e14618d2a9344307fa8a292939958c9bdbb76da4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e14618d2a9344307fa8a292939958c9bdbb76da4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/CWI.so
+BuildID: 49bbca800a767db7a1ab0abb752b7d7e8b213c9b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-49bbca800a767db7a1ab0abb752b7d7e8b213c9b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/DEC-MCS.so
+BuildID: d0c6218b92e83fbd7ff479506a7e069fcf2f8f1b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d0c6218b92e83fbd7ff479506a7e069fcf2f8f1b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-AT-DE-A.so
+BuildID: a6a108f8efaf1a7bb304b81783469cb66c47319a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a6a108f8efaf1a7bb304b81783469cb66c47319a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-AT-DE.so
+BuildID: deacfaed02c1aaea6bef7524751b2623eb767b05
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-deacfaed02c1aaea6bef7524751b2623eb767b05/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-CA-FR.so
+BuildID: f633b3e1e386c4836e21b53863473ebfaeda3c60
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f633b3e1e386c4836e21b53863473ebfaeda3c60/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-DK-NO-A.so
+BuildID: 32eb9f68f58e2df20812cdf0445d0233fd791202
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-32eb9f68f58e2df20812cdf0445d0233fd791202/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-DK-NO.so
+BuildID: f3e0b61eb5e37c89d592e85c6d52356fa2a9231b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f3e0b61eb5e37c89d592e85c6d52356fa2a9231b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-ES-A.so
+BuildID: 3f588121bad439bbbab827551ee02fc49c46f7a7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3f588121bad439bbbab827551ee02fc49c46f7a7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-ES-S.so
+BuildID: 9b6972391a72dc6f24f98d8f376e1767615ec6bc
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9b6972391a72dc6f24f98d8f376e1767615ec6bc/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-ES.so
+BuildID: c3ab345b636d09723c3b0896b4b5e03f45dbcc3d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c3ab345b636d09723c3b0896b4b5e03f45dbcc3d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-FI-SE-A.so
+BuildID: 98a3efa84707f6134648d19e75318097439ba752
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-98a3efa84707f6134648d19e75318097439ba752/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-FI-SE.so
+BuildID: ef4e65cc142444f1e5aa4ecc1168bf9f54f2f0fe
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ef4e65cc142444f1e5aa4ecc1168bf9f54f2f0fe/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-FR.so
+BuildID: 4d8025d4af77cd2e8bbdbc8488255d67aeedc934
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4d8025d4af77cd2e8bbdbc8488255d67aeedc934/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-IS-FRISS.so
+BuildID: 0fe389a94449aa3aa6e605a574e105ae3166ed15
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0fe389a94449aa3aa6e605a574e105ae3166ed15/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-IT.so
+BuildID: 71b399c48ceccb019eb3e854ffa8deb167a359bf
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-71b399c48ceccb019eb3e854ffa8deb167a359bf/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-PT.so
+BuildID: 9b7ed5cc491f23235fee1e7c13080eafbc776f43
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9b7ed5cc491f23235fee1e7c13080eafbc776f43/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-UK.so
+BuildID: c9b2b64c789af0fc4305e4d788009fc781c82f1e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c9b2b64c789af0fc4305e4d788009fc781c82f1e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EBCDIC-US.so
+BuildID: b7845f4245a7c89eeab4a592285994fa4e0daa6b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b7845f4245a7c89eeab4a592285994fa4e0daa6b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ECMA-CYRILLIC.so
+BuildID: efb9f6f4222e28e1515bf01b0ce83f7c06ed097e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-efb9f6f4222e28e1515bf01b0ce83f7c06ed097e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-CN.so
+BuildID: 99c4f8f4f484d7275d90c6f29c7fbc3e13c1dc3b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-99c4f8f4f484d7275d90c6f29c7fbc3e13c1dc3b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-JISX0213.so
+BuildID: b5c177884ebe2c48a3b8cecdcbaaf171214963dd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b5c177884ebe2c48a3b8cecdcbaaf171214963dd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-JP-MS.so
+BuildID: 76137309afb087715459d3a294848c763da31898
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-76137309afb087715459d3a294848c763da31898/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-JP.so
+BuildID: 991c7788925a66fa6dd6985d92bafd85c0a4c020
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-991c7788925a66fa6dd6985d92bafd85c0a4c020/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-KR.so
+BuildID: 6d98490e4410a4844e509d77fff81a5b01ea34ce
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6d98490e4410a4844e509d77fff81a5b01ea34ce/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/EUC-TW.so
+BuildID: 9c7ccd3ef99e8c2c40c3d840b0786b50c9c1c0e4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9c7ccd3ef99e8c2c40c3d840b0786b50c9c1c0e4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GB18030.so
+BuildID: 0381ab90ffa89ef47132fd53f6fd316eedff9b31
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0381ab90ffa89ef47132fd53f6fd316eedff9b31/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GBBIG5.so
+BuildID: 26a3fa7ecafb7b7149dbcd741eb27365c4dd5706
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-26a3fa7ecafb7b7149dbcd741eb27365c4dd5706/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GBGBK.so
+BuildID: 8b2f69dee677834648b6eed5dde1995f182d70c5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8b2f69dee677834648b6eed5dde1995f182d70c5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GBK.so
+BuildID: a52dc609cdf1acb61301e9ed533b175a2970bfd8
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a52dc609cdf1acb61301e9ed533b175a2970bfd8/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GEORGIAN-ACADEMY.so
+BuildID: ed31853894dba7ff836ddf8aa40cd704525cc2d3
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ed31853894dba7ff836ddf8aa40cd704525cc2d3/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GEORGIAN-PS.so
+BuildID: d2ffe3848969336e6ef7b4514a5d30b5936f0d24
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d2ffe3848969336e6ef7b4514a5d30b5936f0d24/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GOST_19768-74.so
+BuildID: 39e3d3745891c7ab2f73d887d09e220bfa0a79ec
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-39e3d3745891c7ab2f73d887d09e220bfa0a79ec/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GREEK-CCITT.so
+BuildID: 345628bc1276e35df7934c691ddcee8b8a53ab6a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-345628bc1276e35df7934c691ddcee8b8a53ab6a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GREEK7-OLD.so
+BuildID: 5073901a876c710f8f1b41c1614d92169f3fde90
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5073901a876c710f8f1b41c1614d92169f3fde90/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/GREEK7.so
+BuildID: f8b483d890c2dd9bcb255132cb8f54f4507f91fb
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f8b483d890c2dd9bcb255132cb8f54f4507f91fb/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/HP-GREEK8.so
+BuildID: 1f1155ed11cf46fbdf366f45c8ccf3c9f97c7f47
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1f1155ed11cf46fbdf366f45c8ccf3c9f97c7f47/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/HP-ROMAN8.so
+BuildID: f7babbe6947a9aee9714178f76c5d8b40aa8e59c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f7babbe6947a9aee9714178f76c5d8b40aa8e59c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/HP-ROMAN9.so
+BuildID: 323d525d2172ab3f00df0cbc3d5a6004f621e6a5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-323d525d2172ab3f00df0cbc3d5a6004f621e6a5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/HP-THAI8.so
+BuildID: 77820c1c2b4f2507417706738fcbc48b56ebba6a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-77820c1c2b4f2507417706738fcbc48b56ebba6a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/HP-TURKISH8.so
+BuildID: 17a300dca340f900224d4cade4992c20007e1179
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-17a300dca340f900224d4cade4992c20007e1179/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM037.so
+BuildID: 62ea6428d26a43c61bcb7bc7ba9dd77704c95b13
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-62ea6428d26a43c61bcb7bc7ba9dd77704c95b13/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM038.so
+BuildID: fec20bb1edf32ce439dcde6f6c13678ba581eee7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-fec20bb1edf32ce439dcde6f6c13678ba581eee7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1004.so
+BuildID: 821cadcbbaa9c7f949d27cfd40fae08c55adbc05
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-821cadcbbaa9c7f949d27cfd40fae08c55adbc05/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1008.so
+BuildID: 28a0e54860e5e7b720027b984f7d3eb781b92e06
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-28a0e54860e5e7b720027b984f7d3eb781b92e06/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1008_420.so
+BuildID: cceeecf4296bd6bc4458731a1ec4856fbafac811
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-cceeecf4296bd6bc4458731a1ec4856fbafac811/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1025.so
+BuildID: 488cc48d3ee180c9a312cc133315a002cc832f65
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-488cc48d3ee180c9a312cc133315a002cc832f65/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1026.so
+BuildID: 9234e24ef5606efcd3dc36062b6a499b6b15e31a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9234e24ef5606efcd3dc36062b6a499b6b15e31a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1046.so
+BuildID: 210c1241d0d606b92e1f94c4030e6721fbc7ad73
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-210c1241d0d606b92e1f94c4030e6721fbc7ad73/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1047.so
+BuildID: 7556ce3fa7718ef0ea3fe10bd7ca2fdff926275f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7556ce3fa7718ef0ea3fe10bd7ca2fdff926275f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1097.so
+BuildID: af7765107cef7a6f680bf1b38b08a5457f149e6b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-af7765107cef7a6f680bf1b38b08a5457f149e6b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1112.so
+BuildID: 5abe5d9faa731399d67ca5aeb3d3ed2912334f90
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5abe5d9faa731399d67ca5aeb3d3ed2912334f90/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1122.so
+BuildID: fb1bde73229e77ca345ca6a40860804d9cf81db6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-fb1bde73229e77ca345ca6a40860804d9cf81db6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1123.so
+BuildID: 8098faf114797f4a451be4b838d4bab928b65d63
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8098faf114797f4a451be4b838d4bab928b65d63/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1124.so
+BuildID: 9af99bf9cb8305a2bc8002069191ad644712bf3b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9af99bf9cb8305a2bc8002069191ad644712bf3b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1129.so
+BuildID: f98db2ab999cf4bfdac3954c652ad236048e752c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f98db2ab999cf4bfdac3954c652ad236048e752c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1130.so
+BuildID: 7f766fce20fdce5b1c7d2d0d37eb3e306c554101
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7f766fce20fdce5b1c7d2d0d37eb3e306c554101/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1132.so
+BuildID: d088fe1035821a9a8c9fed797552a8be56e7d12f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d088fe1035821a9a8c9fed797552a8be56e7d12f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1133.so
+BuildID: 5b9f522fd758075b748eddd3018deb27ba67cf09
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5b9f522fd758075b748eddd3018deb27ba67cf09/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1137.so
+BuildID: a845759b52104e9b0ce66b0a20fe058d2daeb879
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a845759b52104e9b0ce66b0a20fe058d2daeb879/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1140.so
+BuildID: 26f8c53ef9cc90c778dc0fee9b5e7837cdd913c1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-26f8c53ef9cc90c778dc0fee9b5e7837cdd913c1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1141.so
+BuildID: 11e0894e380ce7404e345977b745116c7adc6548
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-11e0894e380ce7404e345977b745116c7adc6548/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1142.so
+BuildID: 0ab1bdc72e255f15c2a8f0fffa412c9a12269353
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0ab1bdc72e255f15c2a8f0fffa412c9a12269353/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1143.so
+BuildID: 29a96791de26d93f816998025a12f72fa713db01
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-29a96791de26d93f816998025a12f72fa713db01/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1144.so
+BuildID: ab0e6f925516cf2327d1646319b9c4ae9ba3d4ca
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ab0e6f925516cf2327d1646319b9c4ae9ba3d4ca/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1145.so
+BuildID: c889d13c5500dcdcb4d26b78723abd28acca1b62
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c889d13c5500dcdcb4d26b78723abd28acca1b62/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1146.so
+BuildID: d375e0d7979b73207e69fc495d82463fc5419983
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d375e0d7979b73207e69fc495d82463fc5419983/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1147.so
+BuildID: 843c265fe4cf2ec39a1fa2d91c227b1f7ec77986
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-843c265fe4cf2ec39a1fa2d91c227b1f7ec77986/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1148.so
+BuildID: 9cb690780c6ccbcb217b53b872525a0a5e38d7d7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9cb690780c6ccbcb217b53b872525a0a5e38d7d7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1149.so
+BuildID: a4bf494bfac1baaca23fcd3f37fdd29b88c15cf2
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a4bf494bfac1baaca23fcd3f37fdd29b88c15cf2/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1153.so
+BuildID: 3f0f5425645023d1b02ffafe6608aec42c2783e4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3f0f5425645023d1b02ffafe6608aec42c2783e4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1154.so
+BuildID: 6cf100141d4fae121b2538847c009916c806385b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6cf100141d4fae121b2538847c009916c806385b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1155.so
+BuildID: 236b5036fe4ea27145d1fd178f318a99836288fb
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-236b5036fe4ea27145d1fd178f318a99836288fb/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1156.so
+BuildID: 63dc7a560f5a2f5989d46c71512c7b294fe463a3
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-63dc7a560f5a2f5989d46c71512c7b294fe463a3/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1157.so
+BuildID: 6796cae5249a12f72481c396019adfda9b3d297e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6796cae5249a12f72481c396019adfda9b3d297e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1158.so
+BuildID: 2f0d142fdd690048bff5fa0e11b73b262d16c872
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2f0d142fdd690048bff5fa0e11b73b262d16c872/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1160.so
+BuildID: 35ee78d8458d7d14f3be20169ccb27721c955bc5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-35ee78d8458d7d14f3be20169ccb27721c955bc5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1161.so
+BuildID: a6307926c8fa60aed76af121a2d54b477ce50108
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a6307926c8fa60aed76af121a2d54b477ce50108/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1162.so
+BuildID: 3dfac7c459abe19478de134ed59863ddfaad200f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3dfac7c459abe19478de134ed59863ddfaad200f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1163.so
+BuildID: 965508a1a94c8ce80d332b93e1b9e318c25a4dd4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-965508a1a94c8ce80d332b93e1b9e318c25a4dd4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1164.so
+BuildID: 8f0eb9c72edd884b95853da0f0c8847a1edb50ed
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8f0eb9c72edd884b95853da0f0c8847a1edb50ed/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1166.so
+BuildID: e2efefb056436bab5eb8e197fc371a35978ad5f7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e2efefb056436bab5eb8e197fc371a35978ad5f7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1167.so
+BuildID: d927f3c1e4d1e9468c6dca8bfe98975fbfc99c5d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d927f3c1e4d1e9468c6dca8bfe98975fbfc99c5d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM12712.so
+BuildID: ba3583ddbf6f264da31c4141865ad2e073ce596c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ba3583ddbf6f264da31c4141865ad2e073ce596c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1364.so
+BuildID: 2c2f39c68a9634173025ec421ff639d7898ed947
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2c2f39c68a9634173025ec421ff639d7898ed947/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1371.so
+BuildID: ebed6d1bf6931e56a585ef1bf14b9203d25dd591
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ebed6d1bf6931e56a585ef1bf14b9203d25dd591/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1388.so
+BuildID: 6f9fd46f84a4c028ba6d5c3c9c584fba15249aec
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6f9fd46f84a4c028ba6d5c3c9c584fba15249aec/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1390.so
+BuildID: e7f26b661cebe65603700a61c2dadf5b8b2c9ccd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e7f26b661cebe65603700a61c2dadf5b8b2c9ccd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1399.so
+BuildID: c67bab68bea4665cc15289889c4a1f54273e1670
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c67bab68bea4665cc15289889c4a1f54273e1670/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM16804.so
+BuildID: 1113b03149aaae756d5bd240ce2a4f40f8a3fde5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1113b03149aaae756d5bd240ce2a4f40f8a3fde5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM256.so
+BuildID: ffef7e10ff1e00b5a9d06d42037539c24009ba31
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ffef7e10ff1e00b5a9d06d42037539c24009ba31/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM273.so
+BuildID: 58353a61bf6c9605b460450e8167dba17892cd0f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-58353a61bf6c9605b460450e8167dba17892cd0f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM274.so
+BuildID: 4939d377af053f5b474b092bc01e6363b55e60ce
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4939d377af053f5b474b092bc01e6363b55e60ce/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM275.so
+BuildID: 90e340f0236e9e7c2df524943238fc290da30047
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-90e340f0236e9e7c2df524943238fc290da30047/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM277.so
+BuildID: 4f777195a0fdd4685a01322d2c0ce9f57bdeabf5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4f777195a0fdd4685a01322d2c0ce9f57bdeabf5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM278.so
+BuildID: 2b2b8285e3aa45fe42e62254a16445d354a73fbf
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2b2b8285e3aa45fe42e62254a16445d354a73fbf/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM280.so
+BuildID: b6236f1b1d3f84768e1533694627af90ea23afb0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b6236f1b1d3f84768e1533694627af90ea23afb0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM281.so
+BuildID: 60b59f9b0ef2106e141b4e98957ee8b0b55632ea
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-60b59f9b0ef2106e141b4e98957ee8b0b55632ea/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM284.so
+BuildID: 8f454650e11423cdab695d31e0617315eaf929d6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8f454650e11423cdab695d31e0617315eaf929d6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM285.so
+BuildID: 6f79479241866a2d16add686b03a0b1645455964
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6f79479241866a2d16add686b03a0b1645455964/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM290.so
+BuildID: f421b57299f1aaa45e3d8fd9af5ce53535451d25
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f421b57299f1aaa45e3d8fd9af5ce53535451d25/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM297.so
+BuildID: 6204485d0cb5cceb2bee61820c7837df3d4762fa
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6204485d0cb5cceb2bee61820c7837df3d4762fa/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM420.so
+BuildID: a610cbbaf1ae60202490bbcbf35cf2388d53818e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a610cbbaf1ae60202490bbcbf35cf2388d53818e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM423.so
+BuildID: df6d03aae29356c7f7a77adaa14363c55fc60c9f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-df6d03aae29356c7f7a77adaa14363c55fc60c9f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM424.so
+BuildID: d9eb24bdfc2bc1e1355285dc97b22669e44a41d8
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d9eb24bdfc2bc1e1355285dc97b22669e44a41d8/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM437.so
+BuildID: 7ea09b1e3abe6b775cfb23c813806b729777bf33
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7ea09b1e3abe6b775cfb23c813806b729777bf33/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM4517.so
+BuildID: c96737e6d225e8f10b96e4b5d0a97a47c3aa0247
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c96737e6d225e8f10b96e4b5d0a97a47c3aa0247/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM4899.so
+BuildID: dadaa7159fd4a3705873decf851b4610bc71a2a8
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-dadaa7159fd4a3705873decf851b4610bc71a2a8/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM4909.so
+BuildID: 8cc8ab817311afc359c84135bdd8f44a110d5733
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8cc8ab817311afc359c84135bdd8f44a110d5733/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM4971.so
+BuildID: 240eb3157fc95d4fab71252a98b54493fc3f36ec
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-240eb3157fc95d4fab71252a98b54493fc3f36ec/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM500.so
+BuildID: 485aabe39ce9e55e4ccb7321eb84997ff163653f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-485aabe39ce9e55e4ccb7321eb84997ff163653f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM5347.so
+BuildID: 4f17bc498cbae3632dcf8a7f92e47d2a777addd0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4f17bc498cbae3632dcf8a7f92e47d2a777addd0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM803.so
+BuildID: 4608e454d5cef177dbb91cbf6f0ed073f794a52c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4608e454d5cef177dbb91cbf6f0ed073f794a52c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM850.so
+BuildID: 3d03a372c0c52dabec2a865337c133a3238ac2a7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3d03a372c0c52dabec2a865337c133a3238ac2a7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM851.so
+BuildID: 105671801850bb216c00340cd679cdf674d56fd6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-105671801850bb216c00340cd679cdf674d56fd6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM852.so
+BuildID: 9da27bfb4d9651639aa8a6795656b20d0209c329
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9da27bfb4d9651639aa8a6795656b20d0209c329/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM855.so
+BuildID: d99db11b9cf05f1a02119448953f78f061e4e4c4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d99db11b9cf05f1a02119448953f78f061e4e4c4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM856.so
+BuildID: 23597e0220ec064aa1cca252969ea2116d2bbd87
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-23597e0220ec064aa1cca252969ea2116d2bbd87/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM857.so
+BuildID: ef995baad62ca39a62c0c61d7455fe58c77cd188
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ef995baad62ca39a62c0c61d7455fe58c77cd188/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM858.so
+BuildID: a77d5f517e6e9bbc4074a9b11d64cea77ec07ce3
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a77d5f517e6e9bbc4074a9b11d64cea77ec07ce3/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM860.so
+BuildID: 1120f303bdac7514dae3afb806c8352ae1733791
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1120f303bdac7514dae3afb806c8352ae1733791/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM861.so
+BuildID: 2592f3f99c335539c5d99645af2e2126aac452d9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2592f3f99c335539c5d99645af2e2126aac452d9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM862.so
+BuildID: 3f35bff76f9c23bd2df935ff11f3024239be411c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3f35bff76f9c23bd2df935ff11f3024239be411c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM863.so
+BuildID: 05df530d6208b6878067eb2cab1ed63c4147dd0d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-05df530d6208b6878067eb2cab1ed63c4147dd0d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM864.so
+BuildID: 7fcf8faa2677dc7544dda1fe1310fe5f914da590
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7fcf8faa2677dc7544dda1fe1310fe5f914da590/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM865.so
+BuildID: 79080626258d308b98e88b1d056ef422733a6789
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-79080626258d308b98e88b1d056ef422733a6789/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM866.so
+BuildID: e21793f8b93a73c791d366f2c32449fe48db5f7f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e21793f8b93a73c791d366f2c32449fe48db5f7f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM866NAV.so
+BuildID: 22f56cf18d7520d65b8d0b8e56885703f4238a91
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-22f56cf18d7520d65b8d0b8e56885703f4238a91/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM868.so
+BuildID: a6b2e29960b8728dc346537591d0fca9d233d216
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a6b2e29960b8728dc346537591d0fca9d233d216/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM869.so
+BuildID: ffeabf2ef41999e67d6fe3398b98100e71cc15bd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ffeabf2ef41999e67d6fe3398b98100e71cc15bd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM870.so
+BuildID: 023f0d89f87b3a9bf53d04e95221a91a4b6a0985
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-023f0d89f87b3a9bf53d04e95221a91a4b6a0985/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM871.so
+BuildID: 7d1d9d315a053046aac029daa635b1f46afd499d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7d1d9d315a053046aac029daa635b1f46afd499d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM874.so
+BuildID: 5abeef88808200dee4c823b66183c5314dce7199
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5abeef88808200dee4c823b66183c5314dce7199/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM875.so
+BuildID: bc37d5e972807e9ac6775770b78f3a06301e890a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bc37d5e972807e9ac6775770b78f3a06301e890a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM880.so
+BuildID: 874ea7c32d81f9b4318bb9bd8d4c4c66caf33e42
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-874ea7c32d81f9b4318bb9bd8d4c4c66caf33e42/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM891.so
+BuildID: 95c9ca100c109abe549dc1b3f4371bd8d76a07b6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-95c9ca100c109abe549dc1b3f4371bd8d76a07b6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM901.so
+BuildID: 91032a475c46c3d24bc3df1e81c18f2897ced750
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-91032a475c46c3d24bc3df1e81c18f2897ced750/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM902.so
+BuildID: 1e89ca55e7276d7127526c3a6116319632c1f8e9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1e89ca55e7276d7127526c3a6116319632c1f8e9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM903.so
+BuildID: ab40de1b699abed23b616bae66bdc4df71058358
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ab40de1b699abed23b616bae66bdc4df71058358/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM9030.so
+BuildID: 2ce1af5a5b0c92535bc0758932de2cc6c755b0af
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2ce1af5a5b0c92535bc0758932de2cc6c755b0af/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM904.so
+BuildID: f9b78324028fae562d53699a6dab776a499fe24d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-f9b78324028fae562d53699a6dab776a499fe24d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM905.so
+BuildID: 1a2df3481491f1062839a89639019fabcde3ea70
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1a2df3481491f1062839a89639019fabcde3ea70/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM9066.so
+BuildID: 6cb23897bb9d476cbcd0b8b67ce89f9d9c9cebe2
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6cb23897bb9d476cbcd0b8b67ce89f9d9c9cebe2/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM918.so
+BuildID: 150c0c831d078b91a1bf7294d4dd63f088d183fe
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-150c0c831d078b91a1bf7294d4dd63f088d183fe/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM921.so
+BuildID: b97c4c82f9a83fa8e7ca65861562401598b460dc
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b97c4c82f9a83fa8e7ca65861562401598b460dc/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM922.so
+BuildID: 0f781958be9aa1e437d609a3777876d2c62040da
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0f781958be9aa1e437d609a3777876d2c62040da/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM930.so
+BuildID: b2ba2e932bc3378dd1d8c5edadb64dc352b2379e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b2ba2e932bc3378dd1d8c5edadb64dc352b2379e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM932.so
+BuildID: e8b284f5fcb464dd1e2733415339a3135eb90dba
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e8b284f5fcb464dd1e2733415339a3135eb90dba/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM933.so
+BuildID: 2a43e2275843c46ecefc72793f921d76ec554448
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2a43e2275843c46ecefc72793f921d76ec554448/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM935.so
+BuildID: b066efc2580168b46de17e42b9c23dbb4e6d4277
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b066efc2580168b46de17e42b9c23dbb4e6d4277/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM937.so
+BuildID: b591aad5218e845b12d306a5a9ccbe2f437a5da1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b591aad5218e845b12d306a5a9ccbe2f437a5da1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM939.so
+BuildID: 7580c20cb089aa043f7011f798094bbe90f510b4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7580c20cb089aa043f7011f798094bbe90f510b4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM943.so
+BuildID: 659b2eede69569d09934e5693cd1d2da1b62fe88
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-659b2eede69569d09934e5693cd1d2da1b62fe88/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM9448.so
+BuildID: 5f431d997928f714491748af462e10eea167bb84
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5f431d997928f714491748af462e10eea167bb84/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IEC_P27-1.so
+BuildID: 42b9caf67728f6c8924393d101505f5e9b1fd073
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-42b9caf67728f6c8924393d101505f5e9b1fd073/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/INIS-8.so
+BuildID: 956b37f31ea249ceb89f4757aafa70cbb0adaa82
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-956b37f31ea249ceb89f4757aafa70cbb0adaa82/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/INIS-CYRILLIC.so
+BuildID: 4b74c5d796944553c367e6f2bbe20514aa479621
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4b74c5d796944553c367e6f2bbe20514aa479621/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/INIS.so
+BuildID: ae93f0886179d9e72ed5a466f3afa70c47f4401e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ae93f0886179d9e72ed5a466f3afa70c47f4401e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISIRI-3342.so
+BuildID: 2a9e14b1192916177f26938df689929d8b273fbf
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2a9e14b1192916177f26938df689929d8b273fbf/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-CN-EXT.so
+BuildID: 0eea63e27655e29f3677fa6c3fb90b3c21876be6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0eea63e27655e29f3677fa6c3fb90b3c21876be6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-CN.so
+BuildID: c83dafea7f571326a0ed6a8d7bb77707ab9cf81f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c83dafea7f571326a0ed6a8d7bb77707ab9cf81f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-JP-3.so
+BuildID: b4fe20998dd18077327af90338a7ccebef1e3932
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b4fe20998dd18077327af90338a7ccebef1e3932/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-JP.so
+BuildID: 21a082da6db04ecbf009556918bad62a445d33f1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-21a082da6db04ecbf009556918bad62a445d33f1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-KR.so
+BuildID: 6dd03f951dea220efae291a6e780e4c71faaf1f0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6dd03f951dea220efae291a6e780e4c71faaf1f0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-IR-197.so
+BuildID: 82f2a589b55b7e0bb61e0f82277398b41fed689b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-82f2a589b55b7e0bb61e0f82277398b41fed689b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-IR-209.so
+BuildID: b0ecd8b3804517f82f29c5bd9fe516b37a332a59
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b0ecd8b3804517f82f29c5bd9fe516b37a332a59/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO646.so
+BuildID: 74374283adaa9cd08d63ab875a8e75a5e4263475
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-74374283adaa9cd08d63ab875a8e75a5e4263475/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-1.so
+BuildID: dacc877850422e5a95861b50eb62a0e233db608d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-dacc877850422e5a95861b50eb62a0e233db608d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-10.so
+BuildID: bc26416d6e2eaa0168082935a538b17a88534f69
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bc26416d6e2eaa0168082935a538b17a88534f69/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-11.so
+BuildID: 4691939d4029e35db44e44c201f78bd81bc4505b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4691939d4029e35db44e44c201f78bd81bc4505b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-13.so
+BuildID: ff7992160defe1d6b86915db9d21a04a65a432bb
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ff7992160defe1d6b86915db9d21a04a65a432bb/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-14.so
+BuildID: 2dff5eaa7d3316022b68a29f93a7bfafeaacca68
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2dff5eaa7d3316022b68a29f93a7bfafeaacca68/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-15.so
+BuildID: ff0119fc0b81ad6f6a83b9e9529bb2755e9ebcbd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ff0119fc0b81ad6f6a83b9e9529bb2755e9ebcbd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-16.so
+BuildID: 561e82e31d3b30cc28ee69f5789025893c7cf9fd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-561e82e31d3b30cc28ee69f5789025893c7cf9fd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-2.so
+BuildID: 79c8675d71b35f173acc80290688fc0dc88a1d82
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-79c8675d71b35f173acc80290688fc0dc88a1d82/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-3.so
+BuildID: 4e6658aebd29649c1b8caaa87e32416bfb0f87ad
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4e6658aebd29649c1b8caaa87e32416bfb0f87ad/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-4.so
+BuildID: 18becc8695ebcf1b9f333763fb3ccd9eb7744af5
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-18becc8695ebcf1b9f333763fb3ccd9eb7744af5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-5.so
+BuildID: 98aca13f72cc26453fa20fd44c61b81feaf44a00
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-98aca13f72cc26453fa20fd44c61b81feaf44a00/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-6.so
+BuildID: 14be03a6acc17b13ea5fba928b9bfed7a90c4b6e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-14be03a6acc17b13ea5fba928b9bfed7a90c4b6e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-7.so
+BuildID: 65406905dbdd7a691df8453fb3dbcef67e0fa36c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-65406905dbdd7a691df8453fb3dbcef67e0fa36c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-8.so
+BuildID: 237f7aa573af6acffa18ffb3648fe8857090f963
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-237f7aa573af6acffa18ffb3648fe8857090f963/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-9.so
+BuildID: afae12f5ad284a9dc808b72a6d5453ecff3ea250
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-afae12f5ad284a9dc808b72a6d5453ecff3ea250/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO8859-9E.so
+BuildID: da06aed27a645462bdf24ee7bb71fcea6fb3acd6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-da06aed27a645462bdf24ee7bb71fcea6fb3acd6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_10367-BOX.so
+BuildID: 44c6a8b21da85c35352f932bbdb94b8d6f4805f8
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-44c6a8b21da85c35352f932bbdb94b8d6f4805f8/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_11548-1.so
+BuildID: c415150627eb8dcdd9bcde61ce5a93f4f717ebf1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c415150627eb8dcdd9bcde61ce5a93f4f717ebf1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_2033.so
+BuildID: 221f0f83963731b1b114e8a899d9d266e8b65aaa
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-221f0f83963731b1b114e8a899d9d266e8b65aaa/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_5427-EXT.so
+BuildID: bc2a14cb97e34ef218825ba98ce141d6d039b216
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bc2a14cb97e34ef218825ba98ce141d6d039b216/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_5427.so
+BuildID: 901b063560a72c30de2e9a80098ff9aff5f97969
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-901b063560a72c30de2e9a80098ff9aff5f97969/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_5428.so
+BuildID: 3d33b00589f97feee15cefb9b66d3425299b61e7
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3d33b00589f97feee15cefb9b66d3425299b61e7/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_6937-2.so
+BuildID: 5e40c46ff0d07a65ed5a45b07a445c90d536ef49
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5e40c46ff0d07a65ed5a45b07a445c90d536ef49/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO_6937.so
+BuildID: e339c1b36ef14e17b07cfedbbc4e53bb254e375c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e339c1b36ef14e17b07cfedbbc4e53bb254e375c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/JOHAB.so
+BuildID: 9c729e5aba701a3b2be4133b2a50adb582991e8c
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9c729e5aba701a3b2be4133b2a50adb582991e8c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/KOI-8.so
+BuildID: 4b5fb8390abd6cecfb98bb15363a52c9d3cc832d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4b5fb8390abd6cecfb98bb15363a52c9d3cc832d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/KOI8-R.so
+BuildID: 69595ecc48310f6935f5bffa11a1f8d65840cfe2
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-69595ecc48310f6935f5bffa11a1f8d65840cfe2/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/KOI8-RU.so
+BuildID: 98bb20484deb26c3966a3a5917128ddd37c3b691
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-98bb20484deb26c3966a3a5917128ddd37c3b691/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/KOI8-T.so
+BuildID: 1b60db5773755a41c2a0f6feaa8a732833e50b60
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1b60db5773755a41c2a0f6feaa8a732833e50b60/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/KOI8-U.so
+BuildID: fb3347afcd444a5d002a60e83af6b8652decdb32
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-fb3347afcd444a5d002a60e83af6b8652decdb32/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/LATIN-GREEK-1.so
+BuildID: 7dd0ae744904213f92172632168bce398ae8f8b8
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7dd0ae744904213f92172632168bce398ae8f8b8/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/LATIN-GREEK.so
+BuildID: b6be5fd791c23c38be2de83418cf29fb1e8d057e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b6be5fd791c23c38be2de83418cf29fb1e8d057e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MAC-CENTRALEUROPE.so
+BuildID: c766ae627e9832efcf7e428588c678a8cbc660ef
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c766ae627e9832efcf7e428588c678a8cbc660ef/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MAC-IS.so
+BuildID: 4f1650c08b4f9cd7faea5687706374f53cfd76dd
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4f1650c08b4f9cd7faea5687706374f53cfd76dd/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MAC-SAMI.so
+BuildID: 3b7d6241e4d0ece1642c0f42bc1963493b1d6679
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3b7d6241e4d0ece1642c0f42bc1963493b1d6679/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MAC-UK.so
+BuildID: ccdfe51f69af84ecdf04ea4ddb7cdacb83c7b1ff
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ccdfe51f69af84ecdf04ea4ddb7cdacb83c7b1ff/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MACINTOSH.so
+BuildID: 5f14f3f4909e377baf1a045d6fd5cb753106da99
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5f14f3f4909e377baf1a045d6fd5cb753106da99/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/MIK.so
+BuildID: ff18961f39956161b02493ed922748363c5c1ade
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ff18961f39956161b02493ed922748363c5c1ade/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/NATS-DANO.so
+BuildID: 842fb62e7813e9a14b0bbdc88bf47586fec0bb40
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-842fb62e7813e9a14b0bbdc88bf47586fec0bb40/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/NATS-SEFI.so
+BuildID: 0c6135ba696b0a87d1809b2b30f8712e44ea6b07
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0c6135ba696b0a87d1809b2b30f8712e44ea6b07/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/PT154.so
+BuildID: 3f66e764a83e60817b93901d3574c7e77a907cb6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3f66e764a83e60817b93901d3574c7e77a907cb6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/RK1048.so
+BuildID: 983cb8bb7bb1d3504570cde28c119cadfa526efe
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-983cb8bb7bb1d3504570cde28c119cadfa526efe/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/SAMI-WS2.so
+BuildID: 4858f350a8eae84622e7c9edb5af25e5eb583eb2
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-4858f350a8eae84622e7c9edb5af25e5eb583eb2/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/SHIFT_JISX0213.so
+BuildID: 1431fe7748d2ead37d51bce23e7c861a03fcd09b
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1431fe7748d2ead37d51bce23e7c861a03fcd09b/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/SJIS.so
+BuildID: 95d17a39bc99091020aed9d0e01fcdd452b30704
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-95d17a39bc99091020aed9d0e01fcdd452b30704/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/T.61.so
+BuildID: bed243fa6efc7ef904b43ec862805664134cc681
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bed243fa6efc7ef904b43ec862805664134cc681/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/TCVN5712-1.so
+BuildID: 21afe159f84ba18bae8bd03acabfd48a75ca6096
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-21afe159f84ba18bae8bd03acabfd48a75ca6096/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/TIS-620.so
+BuildID: 73f0607d9161ae8dbaf4c08818b44733256c617d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-73f0607d9161ae8dbaf4c08818b44733256c617d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/TSCII.so
+BuildID: 8d430e1612a7f3eb7ad8214b6dbc4352ed41ab7f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8d430e1612a7f3eb7ad8214b6dbc4352ed41ab7f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UHC.so
+BuildID: 3959e9eb9cb3a3023a76e0727460d43608d482ef
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3959e9eb9cb3a3023a76e0727460d43608d482ef/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UNICODE.so
+BuildID: ef8f6350196d377a34a1e111d8f5172c93aafefa
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-ef8f6350196d377a34a1e111d8f5172c93aafefa/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UTF-16.so
+BuildID: 3a4edb261b5daf2c3b37c9f5888eb9717c43da00
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-3a4edb261b5daf2c3b37c9f5888eb9717c43da00/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UTF-32.so
+BuildID: 34754360ccd76c57cf6a28f29015f009bd4a3c17
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-34754360ccd76c57cf6a28f29015f009bd4a3c17/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UTF-7.so
+BuildID: 410c23250dfd648171e09b04813ec30e750f3492
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-410c23250dfd648171e09b04813ec30e750f3492/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/VISCII.so
+BuildID: afff8223c940a9916706407dc8661ad0d021d879
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-afff8223c940a9916706407dc8661ad0d021d879/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libCNS.so
+BuildID: a48fb63bf5a8a7d5cb98c3f97726c398473d9276
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-a48fb63bf5a8a7d5cb98c3f97726c398473d9276/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libGB.so
+BuildID: becea303e2f205480cda7a6df637ba9af11bba20
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-becea303e2f205480cda7a6df637ba9af11bba20/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libISOIR165.so
+BuildID: 7d7a4e905d2224aa51bcf0c8783f59c71f57a5c6
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7d7a4e905d2224aa51bcf0c8783f59c71f57a5c6/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libJIS.so
+BuildID: 156fc21de0afd01bf8fe4b6ffc57e0286462bb43
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-156fc21de0afd01bf8fe4b6ffc57e0286462bb43/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libJISX0213.so
+BuildID: 026a4532bf72f3c58ce19395a2733bd78e55d8b9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-026a4532bf72f3c58ce19395a2733bd78e55d8b9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/libKSC.so
+BuildID: 841a6af134adcd91cf65e63aa7809f24713904b0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-841a6af134adcd91cf65e63aa7809f24713904b0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/ld-linux-x86-64.so.2
+BuildID: d1e0e87f381ead4885f87135128da0c20166f55f
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d1e0e87f381ead4885f87135128da0c20166f55f/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libBrokenLocale.so.1
+BuildID: 55f40e9668b8ab690b8b4286a5d067171f1b819d
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-55f40e9668b8ab690b8b4286a5d067171f1b819d/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libanl.so.1
+BuildID: 2be735e55a17da24cadb1a64f0a4d7800e09d111
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-2be735e55a17da24cadb1a64f0a4d7800e09d111/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libc.so.6
+BuildID: 1fa174a830cef40a5b2388add4318ee2795f573e
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-1fa174a830cef40a5b2388add4318ee2795f573e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libc_malloc_debug.so.0
+BuildID: 0db6bfa1721c1e406758d50fb2afcf94dc1af742
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-0db6bfa1721c1e406758d50fb2afcf94dc1af742/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libdl.so.2
+BuildID: fb21c14d3f2acefd14840fc2a80f1113bdd17cc4
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-fb21c14d3f2acefd14840fc2a80f1113bdd17cc4/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libm.so.6
+BuildID: 5c19b46575c2e0b8ac74a3f4bfc041404f4f5e13
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5c19b46575c2e0b8ac74a3f4bfc041404f4f5e13/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libmemusage.so
+BuildID: 78ee5a0667c6f13bc2db2bdd368b5521153139d1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-78ee5a0667c6f13bc2db2bdd368b5521153139d1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libmvec.so.1
+BuildID: d986b746489e076e31108ecda7367be10d8424de
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d986b746489e076e31108ecda7367be10d8424de/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnsl.so.1
+BuildID: b5f328a692271459bfd201e8747ecff412a9316a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b5f328a692271459bfd201e8747ecff412a9316a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnss_compat.so.2
+BuildID: c7a995f3facf231b568c20419f586fb8fc6c08e9
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-c7a995f3facf231b568c20419f586fb8fc6c08e9/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnss_db.so.2
+BuildID: 5b98d004643d019b0ca905969560436370738b78
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5b98d004643d019b0ca905969560436370738b78/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnss_dns.so.2
+BuildID: e51f36ec9be0ec4e216f1320913d6ae120781ef1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e51f36ec9be0ec4e216f1320913d6ae120781ef1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnss_files.so.2
+BuildID: 9863f55bfb57b63d54d38413d4cb5a95c15bd954
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9863f55bfb57b63d54d38413d4cb5a95c15bd954/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libnss_hesiod.so.2
+BuildID: 980d070ee4eb4b0060febd9a6e2c6931eaeba859
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-980d070ee4eb4b0060febd9a6e2c6931eaeba859/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libpcprofile.so
+BuildID: bf9f477b47d5321ee7fcd2dbafe5d6837b093bb0
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-bf9f477b47d5321ee7fcd2dbafe5d6837b093bb0/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libpthread.so.0
+BuildID: 225e91018ededfac32a123ba3b907fa0198c2ce1
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-225e91018ededfac32a123ba3b907fa0198c2ce1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libresolv.so.2
+BuildID: b2e70d86d9f4856f508d6fe1a91f22c5b582d483
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-b2e70d86d9f4856f508d6fe1a91f22c5b582d483/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/librt.so.1
+BuildID: 08a773e8035c122227620e5a2158f6bc28c746cc
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-08a773e8035c122227620e5a2158f6bc28c746cc/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libthread_db.so.1
+BuildID: 00f48febb4cbb1ea7de03539ef63d3edbf30268a
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-00f48febb4cbb1ea7de03539ef63d3edbf30268a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libutil.so.1
+BuildID: 8b9a1cd85699ba4f6d1541dd01c84fc98f960085
+Version: 2.44+r5+g7cba77790f32-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-8b9a1cd85699ba4f6d1541dd01c84fc98f960085/debuginfo
+
