@@ -8764,3 +8764,27 @@ BuildID: 5cb60029dfe5fe643cd1c679b9ed88e9e89d38b5
 Version: 2.44+r50+g1848099f063e-1
 URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5cb60029dfe5fe643cd1c679b9ed88e9e89d38b5/debuginfo
 
+PackageName: glibc
+FilePath: /usr/bin/ldconfig
+BuildID: 54ccc65b73b35c6a4e430dd521f74e5bbae3ee74
+Version: 2.44+r78+gfcfb867c58ab-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-54ccc65b73b35c6a4e430dd521f74e5bbae3ee74/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/sln
+BuildID: 53443fa45cdd7400717990c2c560b9c31ff4d4f3
+Version: 2.44+r78+gfcfb867c58ab-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-53443fa45cdd7400717990c2c560b9c31ff4d4f3/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/ld-linux-x86-64.so.2
+BuildID: e2f2bc1f76f8a89c05a7a8a30d489412d05d9ef1
+Version: 2.44+r78+gfcfb867c58ab-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-e2f2bc1f76f8a89c05a7a8a30d489412d05d9ef1/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libc.so.6
+BuildID: 6961407ef2e7877eabf5ed8c5a39aea9de7194c1
+Version: 2.44+r78+gfcfb867c58ab-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6961407ef2e7877eabf5ed8c5a39aea9de7194c1/debuginfo
+
