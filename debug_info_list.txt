@@ -8788,3 +8788,63 @@ BuildID: 6961407ef2e7877eabf5ed8c5a39aea9de7194c1
 Version: 2.44+r78+gfcfb867c58ab-1
 URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-6961407ef2e7877eabf5ed8c5a39aea9de7194c1/debuginfo
 
+PackageName: glibc
+FilePath: /usr/bin/ldconfig
+BuildID: 458090d66b8123b33935343c35fd7715d0e9ff43
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-458090d66b8123b33935343c35fd7715d0e9ff43/debuginfo
+
+PackageName: glibc
+FilePath: /usr/bin/sln
+BuildID: d8f1425db2c1cbc1e4a9ece976c22a42feb3010a
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-d8f1425db2c1cbc1e4a9ece976c22a42feb3010a/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1390.so
+BuildID: 9870e106f1d6ac186055cf779216c7ca21a01f30
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9870e106f1d6ac186055cf779216c7ca21a01f30/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/IBM1399.so
+BuildID: 9d743bb8a4fc410c53744288888889d62263138c
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-9d743bb8a4fc410c53744288888889d62263138c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/ISO-2022-CN-EXT.so
+BuildID: 7e608657baefca8e4bb119ff3f5ba9ecb5d577a5
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7e608657baefca8e4bb119ff3f5ba9ecb5d577a5/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/gconv/UHC.so
+BuildID: 5c605ed6d5b61a5421c88901cecde1d757ac7b92
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-5c605ed6d5b61a5421c88901cecde1d757ac7b92/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/ld-linux-x86-64.so.2
+BuildID: 27b28e657eea1e41f1d8ba9eed84a5ce3ca32a4e
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-27b28e657eea1e41f1d8ba9eed84a5ce3ca32a4e/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libc.so.6
+BuildID: 122fad6925810f7f91e388199f13e000112db609
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-122fad6925810f7f91e388199f13e000112db609/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libc_malloc_debug.so.0
+BuildID: 7ad82c8afbc8c538dcc792daee91107659d3940c
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-7ad82c8afbc8c538dcc792daee91107659d3940c/debuginfo
+
+PackageName: glibc
+FilePath: /usr/lib/libm.so.6
+BuildID: 923df439d2e9df81ee89b5740c7c96b9e484896c
+Version: 2.44+r95+ga19add984c22-1
+URL: https://raw.githubusercontent.com/IngoMeyer441/arch-debuginfo-archive/buildid-923df439d2e9df81ee89b5740c7c96b9e484896c/debuginfo
+
